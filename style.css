@@ -77,7 +77,7 @@ nav a:hover {
 .hero-image {
     position: absolute;
     inset: 0;
-    background-image: url("images/kitchen-green.jpg");
+    background-image: url("kitchen-green.jpg");
     background-size: cover;
     background-position: center;
 }
@@ -315,7 +315,7 @@ nav a:hover {
 }
 
 .about-image {
-    background-image: url("images/front-steps.jpg");
+    background-image: url("front-steps.jpg");
     background-size: cover;
     background-position: center;
     min-height: 450px;
